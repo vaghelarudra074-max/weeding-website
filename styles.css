@@ -1352,22 +1352,30 @@ body.unlocked {
 }
 
 .footer-credit {
+  display: inline-block;
+  padding: 1.2cqw 3.2cqw;
+  border-radius: 999px;
+  background: rgba(6, 13, 31, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(229, 193, 133, 0.28);
   font-family: var(--sans);
   font-size: 2cqw;
   font-weight: 600;
   letter-spacing: 0.35cqw;
-  color: var(--text-muted);
+  color: var(--gold);
   text-transform: uppercase;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
 }
 
 .footer-credit a {
-  color: var(--champagne);
+  color: var(--gold);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .footer-credit a:hover {
-  color: var(--gold);
+  color: var(--champagne);
 }
 
 /* ── MUSIC FAB ── */
