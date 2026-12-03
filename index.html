@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Rohan &amp; Shruti — Wedding Invitation | 21 December 2026</title>
+  <meta name="description" content="You are cordially invited to celebrate the wedding of Rohan &amp; Shruti on 21 December 2026 at The Grand Celebration Hall, Vadodara.">
+  <meta name="theme-color" content="#060d1f">
+  <link rel="preload" href="https://res.cloudinary.com/dticzwbrv/video/upload/v1791446241/Wedding_Invitation_Animation_Ope_20261008132400_rz1yde.mp4" as="video" type="video/mp4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- LANDSCAPE WARNING -->
+<div id="landscape-warning" role="alert" aria-live="assertive">
+  <p class="lw-title">Please Rotate</p>
+  <p class="lw-text">This wedding invitation is best<br>viewed in portrait mode. Please<br>rotate your device.</p>
+</div>
+
+<!-- GLOBAL LOADER -->
+<div id="global-loader" aria-hidden="true">
+  <div class="loader-ring"></div>
+</div>
+
+<!-- INTRO LAYER -->
+<div id="intro-layer" role="dialog" aria-modal="true" aria-label="Opening wedding invitation">
+  <div class="intro-tap-screen" id="tap-screen">
+    <div class="itap-bg" aria-hidden="true"></div>
+    <div class="itap-overlay" aria-hidden="true"></div>
+    <div class="itap-content">
+      <div class="itap-emblem" aria-hidden="true">
+        <svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M58 14C39.5 16.5 26 32.5 28 51C30 69.5 45.5 82.5 64 82C49.5 86 32 79 23.5 65C15 51 17.5 32.5 29.5 22C37.5 15 48 12.5 58 14Z" stroke="#e5c185" stroke-width="1.8" fill="rgba(229,193,133,0.12)" stroke-linejoin="round"/>
+          <path d="M64 26L66.4 33.6L74 36L66.4 38.4L64 46L61.6 38.4L54 36L61.6 33.6L64 26Z" fill="#e5c185"/>
+          <path d="M74 52L75.4 56.6L80 58L75.4 59.4L74 64L72.6 59.4L68 58L72.6 56.6L74 52Z" fill="#f5e2c0"/>
+          <circle cx="51" cy="54" r="1.6" fill="#f5e2c0"/>
+        </svg>
+      </div>
+      <p class="itap-supertitle">With Blessings of</p>
+      <h1 class="itap-title">Rohan &amp; Shruti</h1>
+      <p class="itap-subtitle">#RohanWedsShruti</p>
+      <p class="itap-dateline">21 · December · 2026</p>
+      <button class="btn-tap-begin" id="btn-tap-begin" type="button" aria-label="Tap to begin">
+        ✦ TAP TO BEGIN ✦
+      </button>
+    </div>
+  </div>
+  <video id="intro-video" playsinline webkit-playsinline x5-playsinline disablePictureInPicture fetchpriority="high" preload="auto" aria-hidden="true">
+    <source src="https://res.cloudinary.com/dticzwbrv/video/upload/v1791446241/Wedding_Invitation_Animation_Ope_20261008132400_rz1yde.mp4" type="video/mp4">
+  </video>
+</div>
+
+<!-- GLOBAL FLOATING PETALS & STARLIGHT CANVAS -->
+<canvas id="canvas-petals" aria-hidden="true"></canvas>
+
+<!-- MAIN APP -->
+<main id="app">
+
+  <!-- SECTION 1: COVER -->
+  <section id="sec-cover" aria-label="Wedding Cover">
+    <div class="section-bg" style="background-image:url('images/Sec1.jpg');" aria-hidden="true"></div>
+    <div class="cover-content">
+      <p class="cover-subtitle" data-aos="fade-down" data-aos-delay="100">
+        Together<br>forever under the same stars...
+      </p>
+
+      <div class="cosmic-divider" aria-hidden="true" data-aos="zoom-in" data-aos-delay="200">
+        <svg viewBox="0 0 280 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="div-grad-1l" x1="0" y1="12" x2="115" y2="12" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#e5c185" stop-opacity="0"/>
+              <stop offset="100%" stop-color="#e5c185" stop-opacity="0.9"/>
+            </linearGradient>
+            <linearGradient id="div-grad-1r" x1="165" y1="12" x2="280" y2="12" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#e5c185" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#e5c185" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <line x1="10" y1="12" x2="118" y2="12" stroke="url(#div-grad-1l)" stroke-width="1.2"/>
+          <line x1="162" y1="12" x2="270" y2="12" stroke="url(#div-grad-1r)" stroke-width="1.2"/>
+          <path d="M140 2L142.1 8.4L147 5.5L143.8 10.2L150 12L143.8 13.8L147 18.5L142.1 15.6L140 22L137.9 15.6L133 18.5L136.2 13.8L130 12L136.2 10.2L133 5.5L137.9 8.4L140 2Z" fill="#e5c185"/>
+        </svg>
+      </div>
+
+      <h1 class="cover-hero-script" data-aos="fade-up" data-aos-delay="300">Our Wedding</h1>
+
+      <div class="cover-rings-flourish" aria-hidden="true" data-aos="zoom-in" data-aos-delay="400">
+        <svg viewBox="0 0 340 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Left flourish -->
+          <path d="M12 24C4 24 3 16 10 15C16 14 18 22 32 23C55 24.5 64 16 86 19C102 21 114 25 130 23" stroke="#e5c185" stroke-width="1.4" stroke-linecap="round"/>
+          <!-- Right flourish -->
+          <path d="M328 24C336 24 337 16 330 15C324 14 322 22 308 23C285 24.5 276 16 254 19C238 21 226 25 210 23" stroke="#e5c185" stroke-width="1.4" stroke-linecap="round"/>
+          <!-- Interlocking wedding rings -->
+          <circle cx="159" cy="23" r="13" stroke="#e5c185" stroke-width="2.6"/>
+          <circle cx="159" cy="23" r="10.2" stroke="#f5e2c0" stroke-width="0.7" stroke-opacity="0.65"/>
+          <circle cx="181" cy="23" r="13" stroke="#e5c185" stroke-width="2.6"/>
+          <circle cx="181" cy="23" r="10.2" stroke="#f5e2c0" stroke-width="0.7" stroke-opacity="0.65"/>
+          <!-- Top interlock weave highlight -->
+          <path d="M169.5 14.2C171 16 172 18.2 172 20.5" stroke="#060d1f" stroke-width="4.2" stroke-linecap="round"/>
+          <path d="M168.5 13.5C170.5 15.8 171.8 18.5 171.9 21.5" stroke="#e5c185" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <p class="cover-invited" data-aos="fade-up" data-aos-delay="500">YOU ARE CORDIALLY INVITED</p>
+    </div>
+
+    <div id="scroll-indicator" role="button" aria-label="Scroll to Our Story" tabindex="0">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M12 8v8M8 12l4 4 4-4"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- SECTION 2: OUR STORY -->
+  <section id="sec-story" aria-label="Our Story">
+    <div class="section-bg" style="background-image:url('images/OurStory.jpg');" aria-hidden="true"></div>
+    <div class="story-content">
+      <h2 class="section-heading-script story-title" data-aos="fade-down" data-aos-delay="100">Our Story</h2>
+
+      <div class="cosmic-flourish-star" aria-hidden="true" data-aos="zoom-in" data-aos-delay="180">
+        <svg viewBox="0 0 320 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 14C11 15 10 25 20 26C35 28 56 17 85 18C105 18.5 120 20 135 19" stroke="#e5c185" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M298 14C309 15 310 25 300 26C285 28 264 17 235 18C215 18.5 200 20 185 19" stroke="#e5c185" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M160 7L162.1 13.4L167 10.5L163.8 15.2L170 17L163.8 18.8L167 23.5L162.1 20.6L160 27L157.9 20.6L153 23.5L156.2 18.8L150 17L156.2 15.2L153 10.5L157.9 13.4L160 7Z" fill="#e5c185"/>
+        </svg>
+      </div>
+
+      <p class="story-body" data-aos="fade-up" data-aos-delay="260">
+        Two souls, one journey...<br>
+        From strangers to best friends,<br>
+        from friends to forever.
+      </p>
+
+      <div class="cosmic-divider" aria-hidden="true" data-aos="zoom-in" data-aos-delay="340">
+        <svg viewBox="0 0 280 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="10" y1="12" x2="118" y2="12" stroke="#e5c185" stroke-opacity="0.65" stroke-width="1.1"/>
+          <line x1="162" y1="12" x2="270" y2="12" stroke="#e5c185" stroke-opacity="0.65" stroke-width="1.1"/>
+          <path d="M140 2L142.1 8.4L147 5.5L143.8 10.2L150 12L143.8 13.8L147 18.5L142.1 15.6L140 22L137.9 15.6L133 18.5L136.2 13.8L130 12L136.2 10.2L133 5.5L137.9 8.4L140 2Z" fill="#e5c185"/>
+        </svg>
+      </div>
+
+      <p class="story-quote" data-aos="fade-up" data-aos-delay="420">
+        And now, we invite you<br>
+        to be a part of our<br>
+        new chapter.
+      </p>
+
+      <div class="cosmic-heart-divider story-heart-div" aria-hidden="true" data-aos="zoom-in" data-aos-delay="500">
+        <svg viewBox="0 0 320 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14 23C28 28 52 29 76 23C96 18 112 22 130 23" stroke="#e5c185" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"/>
+          <path d="M306 23C292 28 268 29 244 23C224 18 208 22 190 23" stroke="#e5c185" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"/>
+          <path d="M160 35C160 35 147 23.5 147 14.5C147 10 150.5 7 154.5 7C157.5 7 159.5 9.2 160 11.5C160.5 9.2 162.5 7 165.5 7C169.5 7 173 10 173 14.5C173 23.5 160 35 160 35Z" stroke="#e5c185" stroke-width="2" stroke-linejoin="round" fill="none"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: COUPLE GALLERY -->
+  <section id="sec-gallery" aria-label="Couple Gallery">
+    <div class="section-bg" style="background-image:url('images/SecGallery.png');" aria-hidden="true"></div>
+    <div class="gallery-content">
+      <div class="polaroid-stage" data-aos="zoom-in" data-aos-delay="150">
+        <!-- Photo Carousel aligned inside Frame.png transparent cutout -->
+        <div class="gallery-viewport">
+          <div class="swiper gallery-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="images/gallery-1.jpg" alt="Rohan and Shruti watching the twilight sky together">
+              </div>
+              <div class="swiper-slide">
+                <img src="images/gallery-2.jpg" alt="Rohan and Shruti walking under golden fairy lights">
+              </div>
+              <div class="swiper-slide">
+                <img src="images/gallery-3.jpg" alt="Rohan and Shruti dancing under a starry twilight sky">
+              </div>
+              <div class="swiper-slide">
+                <img src="images/gallery-4.jpg" alt="Rohan and Shruti smiling together at golden hour">
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Polaroid Frame Overlay (tape + Better Together ♡) -->
+        <img src="images/Frame.png" alt="" class="polaroid-frame-overlay" aria-hidden="true">
+      </div>
+
+      <!-- Carousel Pagination Dots -->
+      <div class="gallery-controls" data-aos="fade-up" data-aos-delay="280">
+        <div class="swiper-pagination gallery-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: WEDDING EVENTS -->
+  <section id="sec-events" aria-label="Wedding Events">
+    <div class="section-bg" style="background-image:url('images/EventsSchedule.jpg');" aria-hidden="true"></div>
+    <div class="events-content">
+      <div class="events-header" data-aos="fade-down" data-aos-delay="100">
+        <h2 class="section-heading-script events-title">Wedding Events</h2>
+        <div class="cosmic-divider events-divider" aria-hidden="true">
+          <svg viewBox="0 0 280 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="15" y1="12" x2="118" y2="12" stroke="#e5c185" stroke-opacity="0.7" stroke-width="1.1"/>
+            <line x1="162" y1="12" x2="265" y2="12" stroke="#e5c185" stroke-opacity="0.7" stroke-width="1.1"/>
+            <path d="M140 2L142.1 8.4L147 5.5L143.8 10.2L150 12L143.8 13.8L147 18.5L142.1 15.6L140 22L137.9 15.6L133 18.5L136.2 13.8L130 12L136.2 10.2L133 5.5L137.9 8.4L140 2Z" fill="#e5c185"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="events-timeline" role="list">
+        <!-- 1. Sangeet -->
+        <div class="timeline-item" role="listitem" data-aos="fade-up" data-aos-delay="120">
+          <div class="timeline-left">
+            <div class="timeline-badge" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14 25V11.5L26 9V22.5" stroke="#e5c185" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M14 14.5L26 12" stroke="#e5c185" stroke-width="2" stroke-linecap="round"/>
+                <ellipse cx="11.2" cy="25.2" rx="3.2" ry="2.4" transform="rotate(-15 11.2 25.2)" fill="#e5c185"/>
+                <ellipse cx="23.2" cy="22.7" rx="3.2" ry="2.4" transform="rotate(-15 23.2 22.7)" fill="#e5c185"/>
+              </svg>
+            </div>
+            <span class="timeline-h-line" aria-hidden="true"></span>
+          </div>
+          <div class="timeline-info">
+            <h3 class="timeline-name">Sangeet</h3>
+            <p class="timeline-date">19th Dec, 2026</p>
+            <p class="timeline-time">7:00 PM Onwards</p>
+          </div>
+        </div>
+
+        <!-- 2. Mehndi -->
+        <div class="timeline-item" role="listitem" data-aos="fade-up" data-aos-delay="200">
+          <div class="timeline-left">
+            <div class="timeline-badge" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18 29V11" stroke="#e5c185" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M18 23C14 22 11 19.5 10.5 16C14 16.5 16.8 19 18 23Z" fill="#e5c185"/>
+                <path d="M18 23C22 22 25 19.5 25.5 16C22 16.5 19.2 19 18 23Z" fill="#e5c185"/>
+                <path d="M18 17C14.8 16 12.8 14 12.2 11.2C15 11.6 17 13.8 18 17Z" fill="#e5c185"/>
+                <path d="M18 17C21.2 16 23.2 14 23.8 11.2C21 11.6 19 13.8 18 17Z" fill="#e5c185"/>
+                <circle cx="18" cy="8.5" r="2.2" fill="#e5c185"/>
+                <circle cx="11.5" cy="12" r="1.4" fill="#f5e2c0"/>
+                <circle cx="24.5" cy="12" r="1.4" fill="#f5e2c0"/>
+              </svg>
+            </div>
+            <span class="timeline-h-line" aria-hidden="true"></span>
+          </div>
+          <div class="timeline-info">
+            <h3 class="timeline-name">Mehndi</h3>
+            <p class="timeline-date">20th Dec, 2026</p>
+            <p class="timeline-time">4:00 PM Onwards</p>
+          </div>
+        </div>
+
+        <!-- 3. Haldi -->
+        <div class="timeline-item" role="listitem" data-aos="fade-up" data-aos-delay="280">
+          <div class="timeline-left">
+            <div class="timeline-badge" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Haldi bowl -->
+                <path d="M7.5 18.5H24.5C24.5 23.5 21 26.8 16 26.8C11 26.8 7.5 23.5 7.5 18.5Z" fill="#e5c185"/>
+                <ellipse cx="16" cy="18.5" rx="8.5" ry="2.2" fill="#f5e2c0"/>
+                <path d="M11 18C12 15.8 14 15 16 15C18 15 20 15.8 21 18" fill="#e5c185"/>
+                <!-- Floral sprig beside bowl -->
+                <path d="M26 26C26 21 27.5 16.5 29.5 13" stroke="#e5c185" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="29.5" cy="11.5" r="2" fill="#e5c185"/>
+                <circle cx="26.5" cy="15.5" r="1.5" fill="#f5e2c0"/>
+                <circle cx="30" cy="18" r="1.5" fill="#e5c185"/>
+              </svg>
+            </div>
+            <span class="timeline-h-line" aria-hidden="true"></span>
+          </div>
+          <div class="timeline-info">
+            <h3 class="timeline-name">Haldi</h3>
+            <p class="timeline-date">21st Dec, 2026</p>
+            <p class="timeline-time">10:00 AM Onwards</p>
+          </div>
+        </div>
+
+        <!-- 4. Wedding -->
+        <div class="timeline-item" role="listitem" data-aos="fade-up" data-aos-delay="360">
+          <div class="timeline-left">
+            <div class="timeline-badge" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="14.5" cy="21" r="6" stroke="#e5c185" stroke-width="2"/>
+                <circle cx="21.5" cy="21" r="6" stroke="#e5c185" stroke-width="2"/>
+                <path d="M18 15C18 15 14.5 11.8 14.5 9.6C14.5 8.3 15.5 7.4 16.7 7.4C17.4 7.4 17.8 7.8 18 8.3C18.2 7.8 18.6 7.4 19.3 7.4C20.5 7.4 21.5 8.3 21.5 9.6C21.5 11.8 18 15 18 15Z" fill="#e5c185"/>
+              </svg>
+            </div>
+            <span class="timeline-h-line" aria-hidden="true"></span>
+          </div>
+          <div class="timeline-info">
+            <h3 class="timeline-name">Wedding</h3>
+            <p class="timeline-date">21st Dec, 2026</p>
+            <p class="timeline-time">7:00 PM Onwards</p>
+          </div>
+        </div>
+
+        <!-- 5. Reception -->
+        <div class="timeline-item" role="listitem" data-aos="fade-up" data-aos-delay="440">
+          <div class="timeline-left">
+            <div class="timeline-badge" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Left flute -->
+                <path d="M11 11L15.5 10L16 16.5C16.1 18.2 15 19.5 13.5 19.8C12 20.1 10.6 19 10.5 17.3L11 11Z" stroke="#e5c185" stroke-width="1.6" stroke-linejoin="round"/>
+                <line x1="13.5" y1="19.8" x2="12.5" y2="26.5" stroke="#e5c185" stroke-width="1.6" stroke-linecap="round"/>
+                <line x1="10" y1="26.8" x2="15" y2="26.2" stroke="#e5c185" stroke-width="1.6" stroke-linecap="round"/>
+                <!-- Right flute -->
+                <path d="M25 11L20.5 10L20 16.5C19.9 18.2 21 19.5 22.5 19.8C24 20.1 25.4 19 25.5 17.3L25 11Z" stroke="#e5c185" stroke-width="1.6" stroke-linejoin="round"/>
+                <line x1="22.5" y1="19.8" x2="23.5" y2="26.5" stroke="#e5c185" stroke-width="1.6" stroke-linecap="round"/>
+                <line x1="21" y1="26.2" x2="26" y2="26.8" stroke="#e5c185" stroke-width="1.6" stroke-linecap="round"/>
+                <!-- Sparkle -->
+                <path d="M18 6V8.5M16.5 7.5L15 6.5M19.5 7.5L21 6.5" stroke="#f5e2c0" stroke-width="1.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="timeline-h-line" aria-hidden="true"></span>
+          </div>
+          <div class="timeline-info">
+            <h3 class="timeline-name">Reception</h3>
+            <p class="timeline-date">22nd Dec, 2026</p>
+            <p class="timeline-time">7:00 PM Onwards</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="events-tagline" data-aos="fade-up" data-aos-delay="480">
+        <span>Join us in celebrating our special moments</span>
+        <svg class="inline-heart-svg" viewBox="0 0 24 22" fill="none" aria-hidden="true">
+          <path d="M12 20C12 20 3 13 3 7.2C3 4.2 5.4 2 8.2 2C10 2 11.4 3.1 12 4.6C12.6 3.1 14 2 15.8 2C18.6 2 21 4.2 21 7.2C21 13 12 20 12 20Z" stroke="#e5c185" stroke-width="1.8" stroke-linejoin="round"/>
+        </svg>
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 5: VENUE -->
+  <section id="sec-venue" aria-label="Wedding Venue">
+    <div class="section-bg" style="background-image:url('images/Venue.jpg');" aria-hidden="true"></div>
+    <div class="venue-content">
+      <div class="venue-top" data-aos="fade-down" data-aos-delay="100">
+        <h2 class="section-heading-script venue-title">Venue</h2>
+        <div class="cosmic-divider venue-divider" aria-hidden="true">
+          <svg viewBox="0 0 280 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="10" y1="12" x2="118" y2="12" stroke="#e5c185" stroke-opacity="0.7" stroke-width="1.1"/>
+            <line x1="162" y1="12" x2="270" y2="12" stroke="#e5c185" stroke-opacity="0.7" stroke-width="1.1"/>
+            <path d="M140 2L142.1 8.4L147 5.5L143.8 10.2L150 12L143.8 13.8L147 18.5L142.1 15.6L140 22L137.9 15.6L133 18.5L136.2 13.8L130 12L136.2 10.2L133 5.5L137.9 8.4L140 2Z" fill="#e5c185"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="venue-bottom">
+        <h3 class="venue-name" data-aos="fade-up" data-aos-delay="180">The Grand Celebration Hall</h3>
+        <p class="venue-address" data-aos="fade-up" data-aos-delay="260">
+          123 Celebration Lane,<br>
+          Vadodara, Gujarat &ndash; 390001
+        </p>
+
+        <a href="https://maps.google.com/?q=The+Grand+Celebration+Hall+Vadodara+Gujarat+390001"
+           class="btn-venue-directions"
+           target="_blank"
+           rel="noreferrer"
+           data-aos="zoom-in"
+           data-aos-delay="320">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>GET DIRECTIONS</span>
+        </a>
+
+        <div class="cosmic-divider venue-divider-low" aria-hidden="true" data-aos="zoom-in" data-aos-delay="380">
+          <svg viewBox="0 0 280 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="10" y1="12" x2="118" y2="12" stroke="#e5c185" stroke-opacity="0.65" stroke-width="1.1"/>
+            <line x1="162" y1="12" x2="270" y2="12" stroke="#e5c185" stroke-opacity="0.65" stroke-width="1.1"/>
+            <path d="M140 2L142.1 8.4L147 5.5L143.8 10.2L150 12L143.8 13.8L147 18.5L142.1 15.6L140 22L137.9 15.6L133 18.5L136.2 13.8L130 12L136.2 10.2L133 5.5L137.9 8.4L140 2Z" fill="#e5c185"/>
+          </svg>
+        </div>
+
+        <p class="venue-closing" data-aos="fade-up" data-aos-delay="440">
+          Your presence will make<br>
+          our day even more special.
+        </p>
+
+        <div class="cosmic-heart-divider venue-heart-div" aria-hidden="true" data-aos="zoom-in" data-aos-delay="500">
+          <svg viewBox="0 0 320 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 23C28 28 52 29 76 23C96 18 112 22 130 23" stroke="#e5c185" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"/>
+            <path d="M306 23C292 28 268 29 244 23C224 18 208 22 190 23" stroke="#e5c185" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"/>
+            <path d="M160 35C160 35 147 23.5 147 14.5C147 10 150.5 7 154.5 7C157.5 7 159.5 9.2 160 11.5C160.5 9.2 162.5 7 165.5 7C169.5 7 173 10 173 14.5C173 23.5 160 35 160 35Z" stroke="#e5c185" stroke-width="2" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: RSVP -->
+  <section id="sec-rsvp" aria-label="RSVP">
+    <div class="section-bg rsvp-bg" style="background-image:url('images/RSVP_Form.jpg');" aria-hidden="true"></div>
+    <div class="rsvp-content">
+      <div class="rsvp-header" data-aos="fade-down" data-aos-delay="100">
+        <h2 class="section-heading-script rsvp-title">RSVP</h2>
+        <div class="cosmic-divider rsvp-divider" aria-hidden="true">
+          <svg viewBox="0 0 280 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="15" y1="12" x2="118" y2="12" stroke="#e5c185" stroke-opacity="0.7" stroke-width="1.1"/>
+            <line x1="162" y1="12" x2="265" y2="12" stroke="#e5c185" stroke-opacity="0.7" stroke-width="1.1"/>
+            <path d="M140 2L142.1 8.4L147 5.5L143.8 10.2L150 12L143.8 13.8L147 18.5L142.1 15.6L140 22L137.9 15.6L133 18.5L136.2 13.8L130 12L136.2 10.2L133 5.5L137.9 8.4L140 2Z" fill="#e5c185"/>
+          </svg>
+        </div>
+      </div>
+
+      <p class="rsvp-subtitle" data-aos="fade-up" data-aos-delay="180">
+        Kindly confirm your presence by<br>
+        15th December, 2026
+      </p>
+
+      <form class="rsvp-form" id="rsvp-form" onsubmit="event.preventDefault(); sendRSVP();" novalidate data-aos="fade-up" data-aos-delay="260">
+        <div id="rsvp-alert" class="rsvp-alert-box" role="alert" aria-live="polite">
+          <span class="alert-icon" aria-hidden="true">✦</span>
+          <span id="rsvp-alert-text">Please enter your name before submitting.</span>
+          <button type="button" class="alert-x" onclick="closeRsvpAlert()" aria-label="Dismiss alert">&times;</button>
+        </div>
+
+        <div class="rsvp-pill-input">
+          <label for="rsvp-name" class="sr-only">Your Name</label>
+          <span class="pill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v1.6c0 .4.4.8.8.8h17.6c.4 0 .8-.4.8-.8v-1.6c0-3.2-6.4-4.8-9.6-4.8z"/>
+            </svg>
+          </span>
+          <input type="text" id="rsvp-name" class="rsvp-input" placeholder="Your Name" autocomplete="name" required>
+        </div>
+
+        <div class="rsvp-pill-input">
+          <label for="rsvp-phone" class="sr-only">Contact Number</label>
+          <span class="pill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+          </span>
+          <input type="tel" id="rsvp-phone" class="rsvp-input" placeholder="Contact Number" autocomplete="tel">
+        </div>
+
+        <!-- Attending Radio Selector -->
+        <div class="att-toggle" role="radiogroup" aria-label="Will you be attending?">
+          <button type="button" class="att-toggle-btn" id="att-yes-btn" role="radio" aria-checked="false" onclick="toggleAttendance('yes')">
+            <span class="att-radio-dot" aria-hidden="true"></span>
+            <span class="att-label">Yes</span>
+          </button>
+          <button type="button" class="att-toggle-btn" id="att-no-btn" role="radio" aria-checked="false" onclick="toggleAttendance('no')">
+            <span class="att-radio-dot" aria-hidden="true"></span>
+            <span class="att-label">No</span>
+          </button>
+        </div>
+
+        <!-- Optional Details (shown smoothly when Yes is selected) -->
+        <div id="events-selection-group" class="rsvp-details-panel" hidden>
+          <div class="rsvp-guests-row">
+            <label for="rsvp-guests" class="rsvp-panel-label">Number of Guests</label>
+            <div class="rsvp-select-wrap">
+              <select id="rsvp-guests" class="rsvp-select">
+                <option value="1" selected>1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4+">4+ Guests</option>
+              </select>
+              <svg class="select-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="rsvp-events-wrap">
+            <p class="rsvp-panel-label">Events Attending</p>
+            <div class="events-checklist">
+              <label class="check-row">
+                <input type="checkbox" name="ev" value="Sangeet" class="ev-check" id="ev-sangeet">
+                <span class="check-sq" aria-hidden="true"></span>
+                <span>Sangeet</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" name="ev" value="Mehndi" class="ev-check" id="ev-mehndi">
+                <span class="check-sq" aria-hidden="true"></span>
+                <span>Mehndi</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" name="ev" value="Haldi" class="ev-check" id="ev-haldi">
+                <span class="check-sq" aria-hidden="true"></span>
+                <span>Haldi</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" name="ev" value="Wedding" class="ev-check" id="ev-wedding">
+                <span class="check-sq" aria-hidden="true"></span>
+                <span>Wedding</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" name="ev" value="Reception" class="ev-check" id="ev-reception">
+                <span class="check-sq" aria-hidden="true"></span>
+                <span>Reception</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <button class="btn-rsvp-submit" type="submit" id="btn-rsvp-submit">
+          <span>CONFIRM ON WHATSAPP</span>
+          <span class="submit-arrow" aria-hidden="true">&rarr;</span>
+        </button>
+      </form>
+
+      <p class="rsvp-tagline" data-aos="fade-up" data-aos-delay="340">
+        Let's make this day<br>
+        <span>unforgettable together</span>
+        <svg class="inline-heart-svg" viewBox="0 0 24 22" fill="none" aria-hidden="true">
+          <path d="M12 20C12 20 3 13 3 7.2C3 4.2 5.4 2 8.2 2C10 2 11.4 3.1 12 4.6C12.6 3.1 14 2 15.8 2C18.6 2 21 4.2 21 7.2C21 13 12 20 12 20Z" stroke="#e5c185" stroke-width="1.8" stroke-linejoin="round"/>
+        </svg>
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 7: CLOSING / FINALE -->
+  <section id="sec-footer" aria-label="Closing Finale">
+    <div class="section-bg" style="background-image:url('images/Footer.jpg');" aria-hidden="true"></div>
+    <div class="footer-content">
+      <div class="footer-top" data-aos="fade-down" data-aos-delay="100">
+        <p class="footer-two-hearts">Two hearts... One forever...</p>
+        <div class="cosmic-heart-divider footer-top-div" aria-hidden="true">
+          <svg viewBox="0 0 260 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="15" y1="14" x2="108" y2="14" stroke="#e5c185" stroke-opacity="0.7" stroke-width="1"/>
+            <line x1="152" y1="14" x2="245" y2="14" stroke="#e5c185" stroke-opacity="0.7" stroke-width="1"/>
+            <path d="M130 22C130 22 121 14.5 121 9.5C121 6.7 123.3 4.8 125.8 4.8C127.6 4.8 129.1 5.9 130 7.6C130.9 5.9 132.4 4.8 134.2 4.8C136.7 4.8 139 6.7 139 9.5C139 14.5 130 22 130 22Z" stroke="#e5c185" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <p class="footer-families">TOGETHER WITH THEIR FAMILIES</p>
+      </div>
+
+      <div class="footer-couple-arc" data-aos="zoom-in" data-aos-delay="220">
+        <span class="footer-name-rohan">Rohan</span>
+        <span class="footer-name-and">and</span>
+        <span class="footer-name-shruti">Shruti</span>
+      </div>
+
+      <div class="footer-invite-block" data-aos="fade-up" data-aos-delay="320">
+        <p class="footer-invite-text">
+          INVITE YOU TO CELEBRATE<br>
+          THEIR WEDDING
+        </p>
+        <div class="cosmic-heart-divider footer-mid-div" aria-hidden="true">
+          <svg viewBox="0 0 260 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="25" y1="14" x2="108" y2="14" stroke="#e5c185" stroke-opacity="0.6" stroke-width="1"/>
+            <line x1="152" y1="14" x2="235" y2="14" stroke="#e5c185" stroke-opacity="0.6" stroke-width="1"/>
+            <path d="M130 22C130 22 121 14.5 121 9.5C121 6.7 123.3 4.8 125.8 4.8C127.6 4.8 129.1 5.9 130 7.6C130.9 5.9 132.4 4.8 134.2 4.8C136.7 4.8 139 6.7 139 9.5C139 14.5 130 22 130 22Z" stroke="#e5c185" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="footer-bottom" data-aos="fade-up" data-aos-delay="420">
+        <p class="footer-forever-script">Let's begin our forever together</p>
+        <div class="cosmic-heart-divider footer-low-div" aria-hidden="true">
+          <svg viewBox="0 0 280 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 18C32 22 58 20 82 17C102 15 114 17 122 17" stroke="#e5c185" stroke-opacity="0.75" stroke-width="1.1" stroke-linecap="round"/>
+            <path d="M268 18C248 22 222 20 198 17C178 15 166 17 158 17" stroke="#e5c185" stroke-opacity="0.75" stroke-width="1.1" stroke-linecap="round"/>
+            <path d="M140 28C140 28 129 19 129 12.2C129 8.6 131.8 6 135.1 6C137.4 6 139.2 7.6 140 9.8C140.8 7.6 142.6 6 144.9 6C148.2 6 151 8.6 151 12.2C151 19 140 28 140 28Z" stroke="#e5c185" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <p class="footer-credit">
+          DESIGNED BY <a href="https://invitebox.in/" target="_blank" rel="noreferrer">INVITEBOX</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- MUSIC FAB -->
+<button id="mfab" type="button" title="Toggle Background Music" onclick="toggleMusic()" aria-label="Toggle background music" aria-pressed="false">
+  <svg id="icon-muted" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+  </svg>
+  <svg id="icon-playing" viewBox="0 0 24 24" fill="currentColor" style="display:none;" aria-hidden="true">
+    <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+  </svg>
+</button>
+
+<audio id="bg-music" loop preload="auto" aria-hidden="true">
+  <source src="audio.mpeg" type="audio/mpeg">
+</audio>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="wedding.js"></script>
+</body>
+</html>
